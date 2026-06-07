@@ -1,4 +1,4 @@
-# Interactive Lake & Weather Simulation
+# DRIFT
 
 Drift is a small interactive environment with no objectives, progression, or notifications. A place to observe, interact, and spend a little time without being asked to do anything.
 
